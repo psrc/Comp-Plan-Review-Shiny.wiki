@@ -4,6 +4,8 @@ Specification Notes
 
 * Possibly add a "Plan" tab alongside "Materials", "Contacts", etc., which would expose the fields in the selected jurisdiction's plan for the selected Plan Year.
 
+* Users should be able to add multiple comments for each material, and also multiple comments for each plan. 
+
 
 
 ### Elements to implement from "Plan Review Tracker.xlsx"
