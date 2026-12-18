@@ -22,3 +22,5 @@ Specification Notes
 * Some plans for a given batch year might be delayed/deferred.  These are still considered tied to the original batch/plan year even though they are reviewed and approved a year (or sometimes two) later.  This is why `PlanReviewYear` is independent of `[Year]` in the Plan table. 
 
 * Amendments or revisions are sometimes submitted in relation to an already-approved plan.  PSRC's Boards to not typically act on or approve these changes, but we need to track these in the database.  These might be tracked as a new _material_ linked to the previously-approved plan. 
+
+* One possible "material" document for a given plan could be the plan document itself.  
